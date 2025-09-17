@@ -2,7 +2,9 @@ import React from 'react'
 
 const Navbar = () => {
   return (
-    <div className='bg-amber-300 text-center'>Navbar</div>
+    <>
+      <div className='bg-amber-300 text-center'>Navbar</div>
+    </>
   )
 }
 
